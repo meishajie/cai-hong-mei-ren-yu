@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#067db3">
+<meta name="application-name" content="彩虹美人鱼">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="彩虹美人鱼">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>彩虹美人鱼 · 星光邮局</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:none;user-select:none}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:#067db3}
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);font:600 16px/1.55 "PingFang SC","Microsoft YaHei",sans-serif}
+canvas,nav{position:fixed;left:0;top:0;width:100%;height:100%;height:100dvh;display:block}nav,#status{pointer-events:none}
+nav button{position:absolute;opacity:0;cursor:pointer;border-radius:40px;pointer-events:auto}
+nav button:focus-visible{opacity:1;background:transparent;color:transparent;outline:4px solid #ffcf33}
+#status{position:absolute;width:1px;height:1px;overflow:hidden}
+#screen-help{position:fixed;inset:0;z-index:4;text-align:center;width:min(85vw,352px);max-height:90dvh;margin:auto;padding:20px 23px;color:#154470;border:4px solid white;box-shadow:0 5px #40cae4,0 10px 24px #06366755;border-radius:28px;background:linear-gradient(#fffcf1,#e1fbff)}
+#screen-help:not([open]){display:none}
+#screen-help::backdrop{background:#002b6688}
+#screen-help h2{font-size:22px;margin:0}
+#screen-help p{margin:12px 0 16px;text-align:left}
+#screen-help button{cursor:pointer;font:inherit;font-size:18px;color:#843510;border:2px solid white;border-radius:28px;padding:6px 40px;background:linear-gradient(#fff578,#ff9f1e);box-shadow:0 3px #d26325}
+@media (max-height:360px){#screen-help{padding:9px 18px;width:min(90vw,500px)}#screen-help p{margin:4px 0 8px}}
+</style>
+</head><body>
+<canvas aria-label="彩虹美人鱼"></canvas><div id="status" role="status"></div>
+<nav aria-label="游戏操作"></nav>
+<dialog id="screen-help" aria-labelledby="help-title"><h2 id="help-title"></h2><p></p><button type="button">知道了</button></dialog>
+<script src="./res/game-e450f35090209a348c.js"></script>
+</body></html>

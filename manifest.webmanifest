@@ -1,0 +1,30 @@
+{
+  "name": "彩虹美人鱼 · 星光邮局",
+  "short_name": "彩虹美人鱼",
+  "description": "和小蓝一起游过珊瑚花园，解数学题，帮海洋伙伴送信。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#067db3",
+  "theme_color": "#067db3",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
